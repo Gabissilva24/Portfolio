@@ -1,0 +1,69 @@
+/* style.css - custom styles for the portfolio page */
+
+/* Personalização mínima solicitada: cores, bordas, fontes */
+:root{
+  --primary: #0d6efd;
+  --accent: #6610f2;
+}
+
+body{
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: #f8f9fa;
+  color: #212529;
+}
+
+/* Header */
+header{
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+}
+
+.avatar{
+  width:120px;
+  height:120px;
+  object-fit:cover;
+  border:4px solid rgba(255,255,255,0.25);
+}
+
+/* Timeline simples */
+.timeline li{
+  padding-bottom:12px;
+  border-left:3px solid rgba(13,110,253,0.12);
+  margin-left:8px;
+  padding-left:12px;
+}
+
+/* Projects */
+.project-card img{
+  height:160px;
+  object-fit:cover;
+}
+
+/* Botão tema */
+#themeToggle{
+  --bs-btn-color: #fff;
+}
+
+/* Customizações adicionais */
+.card{
+  border-radius:12px;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+}
+
+/* 3 elementos personalizados (requisito) */
+.lead{ font-style: italic; }
+.badge{ border-radius: 0.5rem; }
+footer{ border-top: 1px solid rgba(0,0,0,0.05); }
+
+/* Dark mode */
+body.dark{
+  background:#121212;
+  color:#e9ecef;
+}
+body.dark header{ filter:brightness(.8); }
+body.dark .card{ background:#1e1e1e; border-color:rgba(255,255,255,0.04); }
+body.dark footer{ background:#0d0d0d; color:#9aa0a6; border-top-color: rgba(255,255,255,0.04); }
